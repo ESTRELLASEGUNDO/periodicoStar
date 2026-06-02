@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Joven</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+
+  <div class="logo">
+
+    <img src="mundo.jpeg">
+
+    <div>
+      <h1>MUNDO JOVEN</h1>
+      <p>Información para tu mundo</p>
+    </div>
+
+  </div>
+
+  <input type="text" placeholder="Buscar...">
+
+</header>
+
+<nav>
+
+  <button class="menu-btn" onclick="abrirMenu()">
+    ☰ Menú
+  </button>
+
+  <div class="menu-links" id="menuLinks">
+
+    <a href="index.html">Inicio</a>
+    <a href="deportes.html">Deportes</a>
+    <a href="musica.html">Música</a>
+    <a href="comida.html">Comida</a>
+    <a href="moda.html">Moda</a>
+    <a href="tecnologia.html">Tecnología</a>
+
+  </div>
+
+</nav>
+
+<main class="grid-container">
+
+  <section>
+
+    <!-- PRINCIPAL -->
+
+    <div class="principal">
+
+      <img src="redes.jpeg">
+    
+
+      <div class="texto">
+
+        <span class="tag azul">NOTICIA PRINCIPAL</span>
+
+        <h2>Redes sociales y jóvenes</h2>
+
+        <p>
+          Las redes sociales forman parte de la vida diaria de millones de jóvenes alrededor
+           del mundo. Plataformas como TikTok, Instagram y YouTube permiten compartir ideas, entretenimiento
+            e información de manera inmediata.
+            Las redes sociales influyen profundamente en los jóvenes al moldear su identidad, autoestima y vida social. Si bien ofrecen espacios valiosos para la creatividad, la conexión con pares y el apoyo emocional, su uso excesivo conlleva riesgos significativos como ansiedad, depresión, alteración del sueño,
+             acoso cibernético y menor rendimiento académico.
+        </p>
+
+        <button class="btn azul">LEER MÁS</button>
+
+      </div>
+
+    </div>
+
+    <!-- CARDS -->
+
+    <div class="cards">
+
+      <div class="card">
+
+        <img src="deportes.jpeg">
+
+        <span class="tag verde">DEPORTES</span>
+
+        <h3>Eventos deportivos juveniles</h3>
+
+        <p>
+          Torneos escolares y competencias juveniles continúan impulsando el talento deportivo.
+        </p>
+
+        <a href="deportes.html">
+          <button class="btn verde">VER MÁS</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="musica.jpeg">
+
+        <span class="tag rosa">MÚSICA</span>
+
+        <h3>Tendencias musicales</h3>
+
+        <p>
+          El pop y la música urbana siguen dominando plataformas digitales.
+        </p>
+
+        <a href="musica.html">
+          <button class="btn rosa">VER MÁS</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="comida.jpeg">
+
+        <span class="tag naranja">COMIDA</span>
+
+        <h3>Comida favorita</h3>
+
+        <p>
+          Hamburguesas y pizzas continúan siendo las favoritas de muchos jóvenes.
+        </p>
+
+        <a href="comida.html">
+          <button class="btn naranja">VER MÁS</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="moda.jpeg">
+
+        <span class="tag morado">MODA</span>
+
+        <h3>Nuevas tendencias</h3>
+
+        <p>
+          La moda oversize y el estilo urbano dominan las redes sociales.
+        </p>
+
+        <a href="moda.html">
+          <button class="btn morado">VER MÁS</button>
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <img src="tecnologia.jpeg">
+
+        <span class="tag azul">TECNOLOGÍA</span>
+
+        <h3>IA y tecnología moderna</h3>
+
+        <p>
+          La inteligencia artificial transforma la manera de aprender y trabajar.
+        </p>
+
+        <a href="tecnologia.html">
+          <button class="btn azul">VER MÁS</button>
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INTERACTIVO -->
+
+  <aside class="interactivo">
+
+    <span class="tag amarillo">ZONA INTERACTIVA</span>
+
+    <h3>ROMPECABEZAS</h3>
+
+    <p>Ordena los números correctamente</p>
+
+    <div id="puzzle">
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>4</button>
+
+    </div>
+
+    <button id="resolver">VER RESULTADO</button>
+
+  </aside>
+
+</main>
+
+<footer>
+
+  <p>© 2026 Mundo Joven</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
